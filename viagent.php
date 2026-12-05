@@ -1,6 +1,6 @@
 <?php
 /**
- * Plugin Name:       Viagent
+ * Plugin Name:       Viagent – MCP Server & AI Agent Connector
  * Description:       Connect your WordPress site to AI agents like Claude, ChatGPT, Cursor, Codex and more using the Model Context Protocol (MCP) — in a few clicks.
  * Version:           1.0.3
  * Requires at least: 6.9
